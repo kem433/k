@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>แบบทดสอบความถนัดแนะนำสาขาเรียน</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 700px; margin: 20px auto; padding: 10px; background: #f9f9f9; }
+    h1 { text-align: center; color: #333; }
+    .question { margin-bottom: 15px; background: #fff; padding: 10px; border-radius: 5px; box-shadow: 0 0 4px #ccc; }
+    label { margin-right: 15px; }
+    button { display: block; margin: 20px auto; padding: 10px 30px; font-size: 16px; border: none; background-color: #007bff; color: white; border-radius: 5px; cursor: pointer;}
+    #result { margin-top: 20px; white-space: pre-wrap; font-weight: bold; color: #222; }
+  </style>
+</head>
+<body>
+
+  <h1>แบบทดสอบความถนัดแนะนำสาขาเรียน</h1>
+
+  <form id="quizForm">
+
+    <!-- ตัวอย่างคำถาม -->
+    <div class="question">
+      <p>1. ชอบนั่งคำนวณตัวเลขหรือจัดการบัญชีไหม?</p>
+      <label><input type="radio" name="q1" value="ACCOUNTING" /> ใช่</label>
+      <label><input type="radio" name="q1" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>2. ชอบจัดการเอกสารหรือวางแผนงานให้เพื่อนไหม?</p>
+      <label><input type="radio" name="q2" value="OFFICE_MANAGEMENT" /> ใช่</label>
+      <label><input type="radio" name="q2" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>3. ชอบขายของหรือช่วยโปรโมตของไหม?</p>
+      <label><input type="radio" name="q3" value="MARKETING" /> ใช่</label>
+      <label><input type="radio" name="q3" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>4. ชอบใช้คอมพิวเตอร์ทำเอกสารหรืองานระบบไหม?</p>
+      <label><input type="radio" name="q4" value="COMPUTER_BUSINESS" /> ใช่</label>
+      <label><input type="radio" name="q4" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>5. ชอบพูดคุยกับคนต่างชาติหรือเรียนภาษาใหม่ไหม?</p>
+      <label><input type="radio" name="q5" value="FOREIGN_LANGUAGE" /> ใช่</label>
+      <label><input type="radio" name="q5" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>6. ชอบวางแผนช็อปปิ้งหรือจัดร้านไหม?</p>
+      <label><input type="radio" name="q6" value="RETAIL_BUSINESS" /> ใช่</label>
+      <label><input type="radio" name="q6" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>7. ชอบออกแบบเสื้อผ้าหรือแฟชั่นไหม?</p>
+      <label><input type="radio" name="q7" value="FASHION_DESIGN" /> ใช่</label>
+      <label><input type="radio" name="q7" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>8. ชอบทำอาหารหรือใส่ใจเรื่องโภชนาการไหม?</p>
+      <label><input type="radio" name="q8" value="FOOD_NUTRITION" /> ใช่</label>
+      <label><input type="radio" name="q8" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>9. ชอบทำงานประดิษฐ์หรืองานตกแต่งไหม?</p>
+      <label><input type="radio" name="q9" value="HOME_ECONOMICS" /> ใช่</label>
+      <label><input type="radio" name="q9" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>10. ชอบดูแลลูกค้าหรือจัดการที่พักไหม?</p>
+      <label><input type="radio" name="q10" value="HOTEL_MANAGEMENT" /> ใช่</label>
+      <label><input type="radio" name="q10" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>11. ชอบวางแผนเที่ยวหรือพาเพื่อนไปเที่ยวไหม?</p>
+      <label><input type="radio" name="q11" value="TOURISM" /> ใช่</label>
+      <label><input type="radio" name="q11" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>12. ชอบเล่นเกมหรืออยากเขียนโปรแกรมไหม?</p>
+      <label><input type="radio" name="q12" value="IT_TECHNOLOGY" /> ใช่</label>
+      <label><input type="radio" name="q12" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>13. ชอบคิดไอเดียใหม่ๆ หรือชอบสร้างสรรค์งานไหม?</p>
+      <label><input type="radio" name="q13" value="CREATIVE" /> ใช่</label>
+      <label><input type="radio" name="q13" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>14. ชอบทำงานละเอียด เช่นจัดของหรือเก็บเอกสารไหม?</p>
+      <label><input type="radio" name="q14" value="DETAIL_ORIENTED" /> ใช่</label>
+      <label><input type="radio" name="q14" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>15. ชอบเป็นคนคุมงานหรือช่วยแก้ปัญหาไหม?</p>
+      <label><input type="radio" name="q15" value="LEADERSHIP" /> ใช่</label>
+      <label><input type="radio" name="q15" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>16. ชอบจัดการเอกสารหรือตารางเวลางานไหม?</p>
+      <label><input type="radio" name="q16" value="OFFICE_MANAGEMENT" /> ใช่</label>
+      <label><input type="radio" name="q16" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>17. ชอบช่วยทำอาหารหรือเรียนรู้เรื่องโภชนาการไหม?</p>
+      <label><input type="radio" name="q17" value="FOOD_NUTRITION" /> ใช่</label>
+      <label><input type="radio" name="q17" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>18. ชอบซ่อมของหรือสนใจเทคโนโลยีใหม่ๆไหม?</p>
+      <label><input type="radio" name="q18" value="IT_TECHNOLOGY" /> ใช่</label>
+      <label><input type="radio" name="q18" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>19. ชอบพูดคุยกับลูกค้าหรือทำงานขายไหม?</p>
+      <label><input type="radio" name="q19" value="SALES_SERVICE" /> ใช่</label>
+      <label><input type="radio" name="q19" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <div class="question">
+      <p>20. ชอบดูแลความสะอาดหรือเตรียมห้องให้น่าอยู่ไหม?</p>
+      <label><input type="radio" name="q20" value="HOTEL_MANAGEMENT" /> ใช่</label>
+      <label><input type="radio" name="q20" value="NONE" /> ไม่ใช่</label>
+    </div>
+
+    <button type="button" onclick="calculateResult()">ดูผลลัพธ์</button>
+
+  </form>
+
+  <div id="result"></div>
+
+  <script>
+    const weights = {
+      q1: { ACCOUNTING: 3 },
+      q2: { OFFICE_MANAGEMENT: 2 },
+      q3: { MARKETING: 2 },
+      q4: { COMPUTER_BUSINESS: 2 },
+      q5: { FOREIGN_LANGUAGE: 3 },
+      q6: { RETAIL_BUSINESS: 2 },
+      q7: { FASHION_DESIGN: 3 },
+      q8: { FOOD_NUTRITION: 3 },
+      q9: { HOME_ECONOMICS: 2 },
+      q10: { HOTEL_MANAGEMENT: 3 },
+      q11: { TOURISM: 2 },
+      q12: { IT_TECHNOLOGY: 3 },
+      q13: { CREATIVE: 2 },
+      q14: { DETAIL_ORIENTED: 2 },
+      q15: { LEADERSHIP: 3 },
+      q16: { OFFICE_MANAGEMENT: 2 },
+      q17: { FOOD_NUTRITION: 2 },
+      q18: { IT_TECHNOLOGY: 2 },
+      q19: { SALES_SERVICE: 3 },
+      q20: { HOTEL_MANAGEMENT: 2 }
+    };
+
+    function calculateResult() {
+      const form = document.getElementById('quizForm');
+      const formData = new FormData(form);
+      // ตรวจสอบว่าตอบครบไหม
+      for (let i=1; i<=20; i++) {
+        if (!formData.has("q"+i)) {
+          alert("กรุณาตอบคำถามข้อที่ " + i + " ให้ครบ");
+          return;
+        }
+      }
+
+      let scores = {};
+
+      for (let i=1; i<=20; i++) {
+        const q = "q"+i;
+        const answer = formData.get(q);
+        if (answer !== "NONE") {
+          if (!scores[answer]) scores[answer] = 0;
+          scores[answer] += weights[q][answer];
+        }
+      }
+
+      // หาคะแนนสูงสุด
+      let maxScore = 0;
+      let bestFields = [];
+      for (const field in scores) {
+        if (scores[field] > maxScore) {
+          maxScore = scores[field];
+          bestFields = [field];
+        } else if (scores[field] === maxScore) {
+          bestFields.push(field);
+        }
+      }
+
+      const careerDesc = {
+        ACCOUNTING: "สาขาวิชาการบัญชี (งานบัญชีและการเงิน)",
+        OFFICE_MANAGEMENT: "สาขาการจัดการสำนักงาน และเลขานุการ",
+        MARKETING: "สาขาวิชาการตลาด (งานขายและโปรโมต)",
+        COMPUTER_BUSINESS: "สาขาคอมพิวเตอร์ธุรกิจ (งานเอกสารและโปรแกรม)",
+        FOREIGN_LANGUAGE: "สาขาภาษาต่างประเทศ (การสื่อสารข้ามภาษา)",
+        RETAIL_BUSINESS: "สาขาธุรกิจค้าปลีก (จัดการร้านค้าและการขาย)",
+        FASHION_DESIGN: "สาขาแฟชั่นและสิ่งทอ (งานออกแบบเสื้อผ้า)",
+        FOOD_NUTRITION: "สาขาอาหารและโภชนาการ (งานทำอาหารและสุขภาพ)",
+        HOME_ECONOMICS: "สาขาคหกรรมศาสตร์ (งานประดิษฐ์และธุรกิจดอกไม้)",
+        HOTEL_MANAGEMENT: "สาขาการโรงแรม (งานบริการและจัดการที่พัก)",
+        TOURISM: "สาขาการท่องเที่ยว (งานวางแผนและบริการท่องเที่ยว)",
+        IT_TECHNOLOGY: "สาขาเทคโนโลยีสารสนเทศ (งานโปรแกรมและเทคโนโลยี)",
+        CREATIVE: "สายงานสร้างสรรค์ (คิดไอเดียและออกแบบ)",
+        DETAIL_ORIENTED: "งานที่ต้องความละเอียดสูง เช่นจัดเอกสาร",
+        LEADERSHIP: "งานบริหารและเป็นผู้นำโครงการ",
+        SALES_SERVICE: "งานขายและบริการลูกค้า"
+      };
+
+      if (bestFields.length === 0) {
+        document.getElementById('result').textContent = "คุณยังไม่ได้ตอบคำถามที่เหมาะสม กรุณาตอบคำถามใหม่อีกครั้ง";
+        return;
+      }
+
+      let resultText = "คุณเหมาะกับสาขาวิชา:\n\n";
+      bestFields.forEach(f => {
+        resultText += "- " + careerDesc[f] + "\n";
+      });
+
+      document.getElementById('result').textContent = resultText;
+    }
+  </script>
+
+</body>
+</html>
